@@ -1,4 +1,3 @@
-# Documentation
 
 ### module:AccordPriorities(*priority, function, willYield*)
 Arguments:
