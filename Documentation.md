@@ -1,3 +1,10 @@
+### Introduction
+
+YieldPriotization, an integrable system in the form of a object-oriented module that allows developers to easily prioritize, accord, and sort functions to yield as they're intended to; it uses a very fast and light-weight main module that uses basic algorithm to sort these functions according to their set values; due to its object-oriented nature, it is very easy-to-use as it provides both constructors & methods.
+
+![7ef6e9cc86b1cfdc322ff3b815025287905a48c2](https://user-images.githubusercontent.com/79014070/213459462-e5935496-0f13-478c-a001-d6a147ef778f.png)
+
+To explain briefly, you can either have multiple or one functions in a priority position; after a method is called, the program will then start from the first priority over to the very last priority position, which makes it easier to organize how you want to structure your yielding-code.
 
 ### module:AccordPriorities(*priority, function, willYield*)
 Arguments:
